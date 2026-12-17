@@ -24,6 +24,7 @@ For questions, feedback, or support requests, feel free to reach out:
 Sorularınız, geri bildirimleriniz veya destek talepleriniz için bize ulaşabilirsiniz:
 
 * **Email:** dengexstudio@gmail.com
+* **Instagram:** [@dengexstudio](https://www.instagram.com/dengexstudio/)
 
 ---
 
